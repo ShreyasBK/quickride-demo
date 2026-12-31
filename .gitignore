@@ -1,0 +1,7 @@
+.env
+memories.json
+__pycache__/
+.pytest_cache/
+.venv/
+quickride.db
+quickride.tmp
